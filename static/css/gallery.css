@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+    font-family: "Pixel";
+}
+
+@font-face {
+  font-family: "Pixel";
+  src: url("../fonts/thatthatnewpixelfamilytest-square.otf") format("opentype");
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "Emoji";
+  src: url("../fonts/EmojiFont.ttf") format("truetype");
+  font-weight: normal;
+}
+
+
+body {
+    height: 480px;
+    width: 800px;
+    overflow: scroll;
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    margin: 0px;
+    border: 1px solid red;
+}
+
+#gallery {
+    width: 100%;
+    height: 100%;
+    overflow: scroll;
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.photos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+
+}
+
+.day img {
+    width: 20%;
+}
+
+.day {
+    width: 100%;
+}
+
+
+#dialog {
+  position: fixed;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  height: 480px;
+  width: 800px;
+  overflow: hidden;
+  background-color: rgba(255, 255, 255, 0.306);
+}
+
+#dialog img {
+    height: 90%;
+}

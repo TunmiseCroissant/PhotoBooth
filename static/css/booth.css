@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+    font-family: "Pixel";
+}
+
+@font-face {
+  font-family: "Pixel";
+  src: url("../fonts/thatthatnewpixelfamilytest-square.otf") format("opentype");
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "Emoji";
+  src: url("../fonts/EmojiFont.ttf") format("truetype");
+  font-weight: normal;
+}
+
+
+body {
+    height: 480px;
+    width: 800px;
+    overflow: hidden;
+    display: flex;
+    background-color: silver;
+    margin: 0px;
+}
+
+#camera {
+    width: 70%;
+    border: 10px solid gray;
+    overflow: hidden;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#video_feeed {
+    height: 100%;
+    width: 100%;
+}
+
+#camera img {
+    height: 100%;
+    border-radius: 30px;
+}
+
+#options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 15%;
+    padding: 0;
+}
+
+#options ul li {
+    padding-bottom: 10px;
+    font-family: "Pixel";
+    font-size: 25px;
+    list-style-type: none;
+}
+
+
+
+li:not(.back-button)::marker {
+    content: "E ";
+    font-family: "Emoji";
+}
+
+#save {
+    width: 15%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#save button {
+    width: 50%;
+    height: 10%;
+    margin-bottom: 15px;
+}
+
+#save img {
+    width: 60%;
+    margin-bottom: 15px;
+}
+
+#filters {
+    display: none;
+    flex-direction: column;
+    overflow: scroll;
+
+}
+
+#filters li {
+    margin-bottom: 20px;
+}
+
+#colorSelector {
+    display: none;
+    flex-direction: column;
+}
+
+#mainOptions {
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+#stickers {
+    flex-direction: column;
+    display: none;
+}
+
+#stickers img {
+    width: 100%;
+}
+
+#sticker-preview {
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    width: 100px;
+    cursor: grab;
+    user-select: none;
+}
+
+.sticker {
+    width: 150px;
+    z-index: 9999;
+    position: absolute;
+    transform: rotate(0deg);
+}
+
+.sticker img {
+    width: 100%;
+}
+
+#CameraStickers {
+    overflow: hidden;
+}
+
+#StickerEditor {
+    display: none;
+    flex-direction: column;
+}

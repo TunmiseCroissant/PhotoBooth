@@ -1,0 +1,61 @@
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <title>Photo Booth</title>
+             <link rel="stylesheet" href="{{ url_for('static', filename='css/booth.css') }}">
+        </head>
+        <body>
+            <div id = "camera">
+                <div id = "CameraStickers">
+                </div>
+                <img id = "video_feed" src="{{ url_for('video_feed') }}">
+                <!-- <img id="sticker-preview" src="" draggable="false"> -->
+            </div>
+            <div id = "options">
+                <ul id = "mainOptions">
+                    <li>Filters</li>
+                    <li>Stickers</li>
+                    <li>Frame</li>
+                </ul>
+                <ul id = "filters">
+                    <li class = "back-button" id = "backFilters"> &lt;- Back</li>
+                </ul>
+                <div id = "colorSelector">
+                    <p class = "back-button" id = "backColors">&lt;- Back</p>
+                     <label>
+                        Color:
+                        <input type="color" id="colorPicker" value="#ff7800">
+                    </label>
+
+                    <label>
+                        Opacity:
+                        <input type="range" id="alphaSlider"
+                            min="0" max="1" step="0.01" value="0.2">
+                    </label>
+                </ul>
+                <button id = "SaveFilter"> Save </button>
+                </div>
+                <div id = "stickers">
+                    <p class = "back-button" id = "backStickers"> &lt;-</p>
+                </div>
+                <div id = "StickerEditor">
+                    <p id = "backStickerEditor">&lt;- Back</p>
+                    <button id = "DeleteSticker">Delete</button>
+                    <label>
+                        Size: 
+                         <button id="decrease">-</button><button id="increase">+</button>
+                    </label>
+                    <label>
+                        Rotation:
+                        <input type="number" min="0" max="359" step ="1" value = "0" id="StickerRotation"> 
+                    </label>
+                </div>
+            </div>
+            <div id = "save">
+                <img src = "{{ url_for('static', filename='images/SwitchCamera.png') }}">
+                <button id = "shoot"></button>
+                <img src = "{{ url_for('static', filename='images/VideoIcon.png') }}">
+            </div>
+            <script src="{{ url_for('static', filename='js/booth.js') }}"></script>
+        </body>
+    </html>
